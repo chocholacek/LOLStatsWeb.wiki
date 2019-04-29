@@ -1,0 +1,1 @@
+[Team](https://github.com/chocholacek/LOLStatsWeb/wiki/Team)
