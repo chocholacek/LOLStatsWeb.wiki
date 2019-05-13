@@ -1,0 +1,1 @@
+This Ad-free open source application lets the user search for a Sumonner on the EUNE server. The search will return some basic information (eg. last played champion) about the summoner and their past games. It also stores the data offline and downloads new one if needed.
