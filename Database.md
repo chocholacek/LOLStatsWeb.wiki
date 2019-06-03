@@ -1,0 +1,7 @@
+Our app can support any database that implements `IDbContext`. This interface contains:
+* `string Version` - represents version of the static champion data stored in the database and is used to update this data when current version of the game changes.
+* `List<SummonerDto> Summoners` - represents stored summoner profiles.
+* `List<ChampionDto> Champions` - represents stored static champion data.
+* `void SaveChangesAsync()` - asynchronously saves data
+
+For purposes of this project, we implemented our own XML database context. `XmlDbContext` stores database data in xml file and schema of this file can be seen [here](https://github.com/chocholacek/LOLStatsWeb/blob/master/App/schema.xsd). For quering the data, we decided to use language-integrated [LINQ](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/getting-started-with-linq) as XQuery queries would need to be implemented with close-to-zero benefit over the LINQ. The biggest 'bottleneck' of the `XmlDbContext` is that it needs to rewrite the whole xml file when `SaveChangesAsync` is called. With IO operations being costly, we concluded that the other database context implementations which are provided in some of the .NET core packages (e.g. [Sqlite](https://docs.microsoft.com/en-us/ef/core/get-started/netcore/new-db-sqlite) would be a better match for this app if it sees production. However, changing the database context stays in the realm of 'possible future improvements' for now.
