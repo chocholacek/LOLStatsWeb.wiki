@@ -1,1 +1,5 @@
-This Ad-free open source application lets the user search for a Sumonner on the EUNE server. The search will return some basic information (eg. last played champion) about the summoner and their past games. It also stores the data offline and downloads new one if needed.
+<h1>About</h1>
+This application lets the user search for a Sumonner on the EUNE server and can also display free rotation. 
+<h1>Summoner Search</h1>
+The main screen includes a search bar, where you can type your summoner name. ![Summoner search bar](https://ibb.co/6rDN11j)
+This will take you to a page, which will show your game history, rank information and your recent winrate already stored on our servers. If you are here for the first time, or want to update your data, you can do so by pressing the Update button.
